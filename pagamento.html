@@ -1,0 +1,58 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Minha Sacola | LM Party</title><style>
+:root{--pink:#ff19ad;--pink2:#ff70d2;--dark:#090615}
+*{box-sizing:border-box}body{margin:0;color:#fff;font-family:Arial,Helvetica,sans-serif;background:#080611 url("fundo-piscina.jpg") center/cover fixed no-repeat}
+body:before{content:"";position:fixed;inset:0;background:rgba(3,2,13,.57);z-index:-1}
+.wrap{width:min(1120px,94%);margin:auto;padding:22px 0 34px}
+.hero{text-align:center;padding:0;margin:0 0 22px}.image-hero img{display:block;width:100%;height:auto;max-height:540px;object-fit:contain;margin:0 auto}
+.logo{font-size:clamp(3rem,10vw,6rem);font-weight:950;letter-spacing:3px;line-height:.9;color:#ffe9fa}
+.script{font-family:"Brush Script MT","Segoe Script",cursive;font-size:clamp(2.5rem,8vw,5rem);font-style:italic;color:#ff8cdb;margin-top:-4px}
+.edition{font-size:clamp(1rem,3vw,1.4rem);letter-spacing:6px;font-weight:800;margin:7px 0;color:#fff}
+.event{font-size:clamp(1.5rem,5vw,2.5rem);font-weight:900;font-style:italic;color:var(--pink2);text-transform:uppercase}
+.tagline{font-size:1.05rem;margin:12px 0 0}
+.columns{display:grid;grid-template-columns:minmax(250px,.8fr) minmax(0,1.35fr);gap:22px;align-items:start}
+.panel{background:rgba(7,5,19,.93);border:2px solid var(--pink);border-radius:21px;box-shadow:0 0 16px #ff19ad88,inset 0 0 22px #ff19ad12;padding:22px;backdrop-filter:blur(8px)}
+.info{display:grid;gap:15px}.infoitem{display:flex;gap:14px;align-items:center}.ico{font-size:2rem;color:var(--pink2);width:40px;text-align:center}
+.infoitem b{display:block;font-size:.82rem;letter-spacing:.5px;margin-bottom:3px}
+.warning{margin-top:18px;text-align:center;border:2px solid #ff52c7;border-radius:18px;padding:17px;box-shadow:0 0 17px #ff19ad88;background:rgba(15,3,21,.94)}
+.warning .alert{font-size:2rem;color:var(--pink2)}.warning h2{margin:5px;color:var(--pink);font-size:1.6rem}.warning p{line-height:1.45}.warning strong{color:#ff4fc6}
+h1{text-align:center;margin:0 0 17px;font-size:clamp(1.5rem,4vw,2rem)}
+.ticket{border:1px solid #ff61cb;border-radius:15px;padding:15px;margin:12px 0;background:linear-gradient(120deg,#180d29ee,#10091dee)}
+.ticket-head{display:flex;justify-content:space-between;gap:10px;align-items:center}.ticket h3{margin:0;font-size:1.06rem}.price{font-size:1.5rem;font-weight:900;color:var(--pink2);white-space:nowrap}
+.desc{color:#e7d7e8;font-size:.86rem;line-height:1.4;margin:7px 0 12px}
+.qtyline{display:flex;align-items:center;justify-content:space-between;gap:12px}.qty{display:flex;align-items:center;gap:11px}
+.qty button{width:40px;height:40px;border:0;border-radius:10px;background:var(--pink);color:#180716;font-size:1.55rem;font-weight:900;cursor:pointer}
+.qty output{min-width:24px;text-align:center;font-size:1.3rem;font-weight:800}
+label{display:block;font-weight:700;margin:15px 0 6px}input{width:100%;padding:13px;border-radius:9px;border:1px solid #ed4cbd;background:#100b1d;color:#fff;font-size:1rem}
+input:focus{outline:2px solid #ff64d0}
+.cart{margin-top:19px;border:2px solid #ff63cd;border-radius:16px;padding:17px;background:rgba(25,5,30,.9);box-shadow:0 0 14px #ff19ad55}
+.cart h2{margin:0 0 12px;color:#ff80d9;font-size:1.35rem}.cartline{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid #ffffff24}
+.cart-empty{color:#ddc8dd;font-size:.92rem}.total{display:flex;justify-content:space-between;align-items:center;padding-top:14px;margin-top:7px;font-weight:900}.total output{font-size:1.8rem;color:var(--pink2)}
+.cta{display:block;text-align:center;width:100%;margin-top:16px;padding:16px;border:0;border-radius:12px;background:linear-gradient(90deg,#ed009d,#ff4dc4);color:white;font-size:1.05rem;font-weight:900;cursor:pointer;text-decoration:none;box-shadow:0 0 18px #ff19ad88}
+.footbar{margin-top:21px;background:rgba(5,4,17,.94);border-radius:14px;padding:14px;display:flex;justify-content:space-around;gap:12px;flex-wrap:wrap;text-align:center}
+.footbrand{text-align:center;color:#ff7bd5;font-family:"Brush Script MT","Segoe Script",cursive;font-size:2.6rem;margin:17px 0 0}
+@media(max-width:760px){.columns{grid-template-columns:1fr}.wrap{width:93%;padding-top:10px}.panel{padding:18px}.edition{letter-spacing:4px}body{background-attachment:scroll}}
+
+.checkout{max-width:680px;margin:0 auto}.muted{color:#e5d4e5;line-height:1.5}.summary{margin:16px 0;padding:16px;border-radius:14px;background:#160d24;border:1px solid #ff61cb}.summary div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid #ffffff22}
+
+.brand-lockup{text-align:center;margin:0 auto 22px}
+.brand-name{position:relative;display:inline-block;color:#ff4fc6;font-size:clamp(3.4rem,11vw,6.8rem);font-weight:950;letter-spacing:2px;line-height:1.05;text-shadow:0 0 8px #ff19ad,0 0 22px #ff19ad,0 0 42px #e600a5}
+.crown{position:absolute;left:0;top:-.48em;font-size:.43em;line-height:1;color:#ff4fc6;text-shadow:0 0 8px #ff19ad,0 0 18px #ff19ad;transform:rotate(-8deg)}
+.brand-event{margin-top:7px;color:#fff;font-size:clamp(1.5rem,5vw,2.6rem);font-weight:900;font-style:italic;text-transform:uppercase;text-shadow:0 0 10px #ff19ad}
+.brand-edition{margin-top:5px;color:#ffd8f3;font-size:clamp(.95rem,2.7vw,1.25rem);font-weight:800;letter-spacing:5px}
+.brand-date{margin-top:10px;color:#fff;font-size:clamp(1rem,3vw,1.3rem);font-weight:800;letter-spacing:3px;text-shadow:0 0 10px #ff19ad}
+</style></head><body><main class="wrap"><header class="hero image-hero"><img src="cabecalho-lm-party.jpg" alt="LM Party — Terceira Edição — Resenha da Chelly"></header>
+<section class="panel checkout"><h1>🛍️ Minha Sacola</h1><p class="muted">Confira os ingressos e o valor do seu pedido antes de seguir.</p><div class="summary" id="summary">Carregando pedido...</div><div class="total"><span>TOTAL A PAGAR</span><output id="total">R$ 0,00</output></div>
+<div class="warning"><h2>Pagamento</h2><p>Seu pedido está separado nesta etapa. Para cobrar o valor exato de acordo com a quantidade de ingressos, precisamos concluir a integração de pagamento dinâmico do PagBank.</p><p><strong>Esta página ainda não confirma pagamento nem gera cobrança Pix.</strong></p></div>
+<button class="cta" id="whats">CONTINUAR PELO WHATSAPP</button><a class="cta" href="index.html" style="background:#26152e">VOLTAR AOS INGRESSOS</a></section><div class="footbrand">LM Party</div></main>
+<script>
+(()=>{const raw=sessionStorage.getItem("lmPartyOrder"),box=document.getElementById("summary"),totalEl=document.getElementById("total"),fmt=n=>n.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
+if(!raw){box.textContent="Nenhum pedido encontrado. Volte e escolha seus ingressos.";document.getElementById("whats").disabled=true;return;}
+const o=JSON.parse(raw),birth=o.birth.split("-").reverse().join("/"),lines=[];
+if(o.early)lines.push(`<div><span>Ingresso antecipado × ${o.early}</span><b>${fmt(o.early*20)}</b></div>`);
+if(o.regular)lines.push(`<div><span>Ingresso regular × ${o.regular}</span><b>${fmt(o.regular*30)}</b></div>`);
+lines.push(`<div><span>Nome</span><b>${o.name}</b></div>`,`<div><span>Nascimento</span><b>${birth}</b></div>`,`<div><span>Telefone</span><b>${o.phone}</b></div>`);
+box.innerHTML=lines.join("");totalEl.textContent=fmt(o.total);
+document.getElementById("whats").addEventListener("click",()=>{const msg=`Olá! Quero concluir meu pedido da LM Party — Resenha da Chelly.\nNome: ${o.name}\nNascimento: ${birth}\nTelefone: ${o.phone}\nIngresso antecipado: ${o.early}\nIngresso regular: ${o.regular}\nTotal: ${fmt(o.total)}\nPor favor, enviem as instruções para pagamento.`;
+location.href="https://wa.me/5592994494792?text="+encodeURIComponent(msg);});
+})();
+</script></body></html>
